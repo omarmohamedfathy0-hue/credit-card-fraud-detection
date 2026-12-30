@@ -1,0 +1,40 @@
+{
+  "source_rows": 284807,
+  "windows": {
+    "train": {
+      "rows": 198607,
+      "positives": 366,
+      "first_second": 0.0,
+      "last_second": 132905.0
+    },
+    "validation": {
+      "rows": 42558,
+      "positives": 55,
+      "first_second": 132906.0,
+      "last_second": 151319.0
+    },
+    "test": {
+      "rows": 42561,
+      "positives": 52,
+      "first_second": 151320.0,
+      "last_second": 172792.0
+    }
+  },
+  "validation_ap": {
+    "plain": 0.7772723953738672,
+    "class_weight": 0.837473471189264,
+    "smote": 0.841375639990673
+  },
+  "selected": "smote",
+  "validation_f1_threshold": 0.9999998276611168,
+  "test": {
+    "prevalence": 0.0012217758041399402,
+    "average_precision": 0.7245628444379634,
+    "precision": 0.9428571428571428,
+    "recall": 0.6346153846153846,
+    "tn": 42507,
+    "fp": 2,
+    "fn": 19,
+    "tp": 33
+  }
+}
